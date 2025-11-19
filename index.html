@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vidhi Shah — Capstone Portfolio</title>
+  <meta name="description" content="Capstone project: responsive portfolio website with API integration (quotes example).">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <div class="logo">VS</div>
+        <div>
+          <h1>Vidhi Shah</h1>
+          <p class="muted">MCA — 1st Year · Aspiring Full-Stack Developer</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#api-demo">API Demo</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Responsive Capstone Website</h2>
+        <p class="lead">A clean, mobile-first portfolio that demonstrates HTML, CSS, JavaScript and a basic API integration. Ready for GitHub Pages.</p>
+        <p><a class="btn" href="#projects">See projects</a> <a class="btn ghost" href="#api-demo">Live demo (API)</a></p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <img src="https://via.placeholder.com/560x360?text=Portfolio+Hero" alt="Project mockup">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+      <h3>About Me</h3>
+      <p>I am Vidhi — an MCA 1st year student learning full-stack development. I build projects with Node.js, Express and MongoDB and create responsive frontends. This capstone shows modern layout, accessibility, and a simple API integration.</p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card">
+      <h3>Selected Projects</h3>
+      <div class="projects-grid">
+        <article class="project">
+          <img src="carwebsite.png" alt="Car Dealership screenshot">
+          <h4>Car Dealership Website</h4>
+          <p>User registration, admin panel, dynamic car details using Node.js + MongoDB.</p>
+        </article>
+
+        <article class="project">
+          <img src="hospitalmanagement.png" alt="Hospital Management screenshot">
+          <h4>Hospital Management System</h4>
+          <p>Appointment booking, patient records & basic role-based flows (Node + Express + MongoDB).</p>
+        </article>
+
+    
+      </div>
+    </section>
+
+    <!-- API Demo -->
+    <section id="api-demo" class="card">
+      <h3>Live API Demo — Random Quote (no API key)</h3>
+      <p>Demonstration of fetching JSON from a public API and rendering it in the page with JS.</p>
+
+      <div class="quote-box" id="quoteBox" aria-live="polite">
+        <p id="quote">Loading quote…</p>
+        <p id="author" class="muted"></p>
+      </div>
+
+      <div class="api-controls">
+        <button id="fetchQuote" class="btn">Get New Quote</button>
+        <button id="copyQuote" class="btn ghost">Copy Quote</button>
+      </div>
+
+      <p class="small muted">This demo uses the public <a href="https://api.quotable.io" target="_blank" rel="noopener noreferrer">Quotable API</a>.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="card">
+      <h3>Contact</h3>
+      <p>If you'd like to collaborate, send an email or message via the form below — demo uses mailto (works without backend).</p>
+
+      <form id="contactForm" action="mailto:vidhikiritshah672@gmail.com" method="post" enctype="text/plain">
+        <label for="name">Name</label>
+        <input id="name" name="name" required placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write a short message"></textarea>
+
+        <div style="margin-top:12px">
+          <button type="submit" class="btn">Send (mailto)</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="muted">© Vidhi Shah — Capstone Project • Hosted on GitHub Pages</p>
+      <p><a href="#" id="topLink">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
